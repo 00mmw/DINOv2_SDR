@@ -1,11 +1,55 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# =====================
+# Conda / venv
+# =====================
+.env
+.venv
+conda-meta/
+env/
+venv/
+
+# =====================
+# Torch / DINOv2 cache
+# =====================
+.cache/
+**/.cache/
+torch_hub/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# =====================
+# mmcv / mmseg build
+# =====================
 build/
 dist/
 *.egg-info/
-**/__pycache__/
 
-**/.ipynb_checkpoints
-**/.ipynb_checkpoints/**
+# =====================
+# Logs / outputs
+# =====================
+logs/
+outputs/
+seg_out/
+*.log
 
-*.swp
-
+# =====================
+# IDE
+# =====================
 .vscode/
+.idea/
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
